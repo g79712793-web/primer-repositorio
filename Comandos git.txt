@@ -1,0 +1,6 @@
+Comandos Basicos
+git init
+git config --global user.name "g79712793-web"
+git config --global user.email g79713793@gmail.com
+git remote add origin https://github.com/g79712793-web/primer-repositorio.git
+git push -u origin master
